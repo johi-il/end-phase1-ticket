@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&family=Outfit:wght@100..900&family=Rouge+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Calligraffitti&family=Merienda:wght@300..900&family=Outfit:wght@100..900&family=Rouge+Script&display=swap');
+
+*{
+    padding: 0px;
+    margin: 0px; 
+}
+
+#container{
+    max-width: 1200px;
+    margin: auto;
+    background: white;
+}
+
+
+#header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    background: #d0fcfada;
+    box-shadow: 0 5px 15px;
+    border-radius: 20px;
+}
+
+img.logo{
+    height: 70px;
+    width : auto;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    border-radius: 50px;
+}
+img,log:hover{
+    transform:scale(1.2);
+}
+#navigation{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#navigation li {
+   list-style: none; 
+   padding: 0 20px;
+   font-family: Merienda;
+   color: rgb(30, 3, 56);
+}.part1{
+    position: relative;
+    top: 10px;
+    height:50vh;
+    width:100%;
+    background-image: url("https://images.unsplash.com/photo-1600478171372-89ef5082ddef?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-position: center;
+    background-size: cover;
+}
+.part1-content{
+    text-align: center;
+    color: whitesmoke;
+    display: flex;
+    justify-content:space-around;
+}
+.part1-content h1{
+    font-family: Calligraffitti;
+    text-decoration: underline;
+    font-size: 50px;
+
+}
+.part1-content p{
+    padding-top: 250px;
+    font-size: larger;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+#pagecontainer{
+    display: flex;
+    flex-direction: column;
+}
+h1{
+    padding-top: 30px;
+    text-align: center;
+    font-family: Calligraffitti;
+    font-weight:bolder;
+    text-decoration:overline;
+    text-shadow: #f11212;
+}
+.part2{
+    padding-top: 30px;
+    display:flex;
+    gap: 20px;
+    justify-content: space-between;
+    
+}
+.boxein{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    justify-content: space-between;
+    background:#000;
+    color: whitesmoke;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    h4{
+        padding: 10px;
+        font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        margin:2px;
+        color: #0000ff;
+        text-align: left;
+    }
+    p{
+        font-family: meridian;
+    }
+    ul{
+        text-align: left;
+    }
+}
+.boxein button{
+    background-color:#0000ff ;
+    border-radius:20px ;
+    font-size: larger;
+    top: 50px;
+    margin-top: auto;
+    align-self: center;
+}
